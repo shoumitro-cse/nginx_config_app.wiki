@@ -1,1 +1,1 @@
-Welcome to the nginx_config_app wiki!
+Welcome to the nginx-rtmp-module wiki!
